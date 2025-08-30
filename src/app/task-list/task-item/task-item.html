@@ -1,0 +1,11 @@
+ <li
+      (click)="toggleComplete()"
+      class="cursor-pointer px-4 py-2 rounded-lg shadow-sm border flex justify-between items-center transition
+             hover:bg-gray-100 mb-4"
+      [class.bg-green-100]="task.completed"
+    >
+      <span [class.line-through]="task.completed" class="text-lg">
+        {{ task.title }}
+      </span>
+      <span *ngIf="task.completed" class="text-green-600 font-semibold">✓</span>
+    </li>

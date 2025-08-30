@@ -1,0 +1,26 @@
+ <div class="max-w-md mx-auto mt-10 p-6 bg-white rounded-xl shadow-lg space-y-6">
+      <h3 class="text-2xl font-bold text-gray-800 text-center">📋 My Tasks</h3>
+
+      <ul class="space-y-2">
+        <task-item
+          *ngFor="let t of tasks"
+          [task]="t"
+          (toggle)="toggleTask($event)">
+        </task-item>
+      </ul>
+
+      <div class="text-center text-gray-600 mt-4">
+        Completed:
+        <span class="font-semibold text-green-700">{{ completedCount }}</span>
+        / {{ tasks.length }}
+      </div>
+
+      <div class="flex gap-2">
+        <input [(ngModel)]="newTaskTitle" placeholder="New task..."
+               class="flex-1 px-3 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400"/>
+        <button (click)="addTask()"
+                class="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition">
+          Add
+        </button>
+      </div>
+    </div>
