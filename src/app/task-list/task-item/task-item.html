@@ -7,5 +7,7 @@
       <span [class.line-through]="task.completed" class="text-lg">
         {{ task.title }}
       </span>
-      <span *ngIf="task.completed" class="text-green-600 font-semibold">✓</span>
+      @if(task.completed){
+        <span class="text-green-600 font-semibold">✓</span>
+      }
     </li>

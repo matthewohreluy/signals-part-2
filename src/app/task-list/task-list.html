@@ -2,11 +2,12 @@
       <h3 class="text-2xl font-bold text-gray-800 text-center">📋 My Tasks</h3>
 
       <ul class="space-y-2">
-        <task-item
-          *ngFor="let t of tasks"
+        @for(t of tasks; track t.id){
+           <task-item
           [task]="t"
           (toggle)="toggleTask($event)">
         </task-item>
+        }
       </ul>
 
       <div class="text-center text-gray-600 mt-4">

@@ -5,7 +5,7 @@ import { NgFor } from '@angular/common';
 
 @Component({
   selector: 'task-list',
-  imports: [FormsModule, TaskItem, NgFor],
+  imports: [FormsModule, TaskItem, ],
   templateUrl: './task-list.html',
   styleUrl: './task-list.scss'
 })
